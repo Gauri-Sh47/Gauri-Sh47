@@ -19,7 +19,7 @@ Motivated **AI student** with a foundation in **Python, SQL, and Data Science**,
 ## 🌟 AI & Tech Experiments  
 
 <div align="center">
-  <a href="#"><img src="https://img.shields.io/badge/Expenses-Tracker-yellow?style=for-the-badge&logo=github" alt="Expenses Tracker"/></a>
+  <a href="https://github.com/Gauri-Sh47/Image-Classification.git"><img src="https://img.shields.io/badge/Image-Classification-yellow?style=for-the-badge&logo=github" alt="Image Classification"/></a>
   <a href="#"><img src="https://img.shields.io/badge/PH%20%26%20Temperature-Indicator-green?style=for-the-badge&logo=github" alt="PH and Temp Indicator"/></a>
   <a href="#"><img src="https://img.shields.io/badge/Python-Workshop-blue?style=for-the-badge&logo=python" alt="Python Workshop"/></a>
   <a href="#"><img src="https://img.shields.io/badge/GenAI-Workshop-orange?style=for-the-badge&logo=ai" alt="GenAI Workshop"/></a>
